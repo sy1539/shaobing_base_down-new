@@ -266,6 +266,7 @@ static void DecodeStdIdData(hcan_t * CAN, CAN_RxHeaderTypeDef * rx_header, uint8
         case DM_M1_ID:
         case DM_M2_ID:
         case DM_M3_ID:
+        
         case DM_M4_ID:
         case DM_M5_ID:
         case DM_M6_ID: {  // 以上ID为DM电机标识符
